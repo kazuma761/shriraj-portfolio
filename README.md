@@ -1,6 +1,6 @@
 # shriraj.blog
 
-Personal portfolio of Shriraj Pardeshi, AI/ML engineer.
+Personal portfolio of Shriraj Pardeshi, full stack AI/ML engineer.
 
 React 18 + Vite + TypeScript + Tailwind CSS + framer-motion. Three routes: `/` (home), `/research`, `/proof`.
 

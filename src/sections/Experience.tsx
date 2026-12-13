@@ -1,23 +1,9 @@
-import { Fragment } from 'react';
-import { currentRole, stats, systems, type FlowNode } from '@/content/experience';
+import { currentRole, stats } from '@/content/experience';
 import { media } from '@/content/site';
 import { LazyVideo } from '@/components/LazyVideo';
 import { Label } from '@/components/ui';
 import { Reveal, WordsPullUp } from '@/components/motion';
-
-/** A tiny pipeline: nodes joined by lines with a pulse running along them. */
-function Flow({ nodes }: { nodes: FlowNode[] }) {
-  return (
-    <div className="flow" aria-hidden="true">
-      {nodes.map((n, i) => (
-        <Fragment key={n.label}>
-          {i > 0 && <span className="link" style={{ ['--d' as string]: `${(i - 1) * 0.6}s` }} />}
-          <span className={n.highlight ? 'node hl' : 'node'}>{n.label}</span>
-        </Fragment>
-      ))}
-    </div>
-  );
-}
+import { Systems } from './Systems';
 
 export function Experience() {
   return (
@@ -57,23 +43,7 @@ export function Experience() {
           ))}
         </div>
 
-        <div className="systems">
-          {systems.map((s, i) => (
-            <Reveal key={s.title} delay={i * 0.08}>
-              <article className="sys">
-                <Flow nodes={s.flow} />
-                <p className="sys-tag">{s.tag}</p>
-                <h3>{s.title}</h3>
-                <p>{s.body}</p>
-                <div className="mt-auto flex flex-wrap gap-1.5 pt-1.5">
-                  {s.chips.map((c) => (
-                    <span key={c} className="chip">{c}</span>
-                  ))}
-                </div>
-              </article>
-            </Reveal>
-          ))}
-        </div>
+        <Systems />
       </div>
     </section>
   );

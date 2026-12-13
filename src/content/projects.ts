@@ -9,61 +9,69 @@ export type Project = {
   process: string[];
   tools: string[];
   note?: string;
+  /** Short highlight shown on the card itself. */
+  badge?: string;
+  /** Card spans two grid columns on wide screens. */
+  wide?: boolean;
   links?: { label: string; href: string }[];
 };
 
 export const projects: Project[] = [
   {
+    id: 'auto-router',
+    title: 'Auto-Router',
+    subtitle: 'Open-source model router for AI agents',
+    year: '2026',
+    monogram: 'R',
+    badge: 'Open source',
+    wide: true,
+    checks: ['Routes every query to the right model', 'Teams stop hitting token limits', 'About 25% more productive employees', 'Works with 8 providers, OpenAI to OpenRouter'],
+    concept:
+      'A router that sits behind the coding agents a company already uses, such as Codex, Claude or Gemini. My own decision model sends each query to the model it actually needs, so the organisation spends its tokens where they count and employees stop running into limits.',
+    process: [
+      'Built a custom decision model that reads each query and decides how much model it needs: a flagship reasoning model for a hard problem, a small fast one for a quick email to the CTO.',
+      'Optimises the organisation’s token budget, so employees stop running out of tokens and hitting usage limits.',
+      'Teams using it are about 25% more productive.',
+      'Routes across API keys from eight frontier-model providers, including OpenAI, Anthropic, Google, DeepSeek and OpenRouter, and picks the skills each query needs.',
+      'Released as open source.',
+    ],
+    tools: ['Python', 'FastAPI', 'Custom decision model', 'OpenAI-compatible APIs', 'OpenRouter'],
+  },
+  {
     id: 'akira',
     title: 'Akira',
-    subtitle: 'Prompt-to-app AI coding platform',
+    subtitle: 'Vibe-coding platform',
     year: '2025',
     monogram: 'A',
-    checks: ['Isolated runs in E2B sandboxes', 'Planner and executor agents work together', 'One-click deploy to your own GitHub'],
+    badge: 'AI Summit India 2026',
+    checks: ['Turns a prompt into a working website', 'Multi-agent orchestration', 'Runs in isolated E2B sandboxes', 'One-click deploy to your GitHub'],
     concept:
-      'A prompt-to-app coding platform where planning and execution agents collaborate in real time, run code safely in isolated sandboxes, and ship the result straight to the user’s GitHub.',
+      'A vibe-coding platform: describe a website in one prompt and a team of agents plans it, writes it and runs it in an isolated E2B sandbox, then deploys it to your own GitHub in one click.',
     process: [
+      'Designed the multi-agent orchestration: a planning agent and execution agents working on one task in real time.',
       'Built secure, isolated code execution on E2B sandboxes.',
-      'Designed the multi-agent session: a planning agent and execution agents working on one task.',
-      'Built the project ingestion pipeline and the automated GitHub deployment flow.',
+      'Built the project ingestion pipeline and the one-click GitHub deployment flow.',
       'Added auth with Clerk and payments with Dodo Payments; deployed on Vercel with a Supabase backend.',
     ],
     tools: ['React', 'Node.js', 'E2B Sandbox', 'Supabase', 'Inngest', 'Clerk', 'Dodo Payments', 'Vercel'],
     note: 'Selected for AI Summit India 2026.',
   },
   {
-    id: 'demandsense',
-    title: 'DemandSense',
-    subtitle: 'SKU-level demand forecasting',
-    year: '2026',
-    monogram: 'D',
-    checks: ['LightGBM + Prophet hybrid', '17% lower error than a moving-average baseline', 'Reorder alerts over FastAPI'],
-    concept:
-      'An AI supply-chain platform that predicts demand per product and warehouse from sales history, seasonality and outside signals such as holidays, promotions and weather.',
-    process: [
-      'Engineered a hybrid LightGBM + Prophet pipeline that cut MAPE by 17% against moving-average baselines.',
-      'Built lag features, rolling averages and holiday flags from a Kaggle demand dataset.',
-      'Served forecasts, accuracy and reorder-point alerts from a FastAPI backend.',
-      'Designed a Next.js dashboard for demand trends, forecast-vs-actual and inventory health.',
-    ],
-    tools: ['Python', 'FastAPI', 'Next.js', 'LightGBM', 'Prophet', 'PostgreSQL'],
-  },
-  {
     id: 'smart-printing',
     title: 'Smart Printing',
-    subtitle: 'Cloud-connected print kiosk · Fluxella',
-    year: '2024',
+    subtitle: 'Distributed cloud printing · Fluxella',
+    year: '2025',
     monogram: 'P',
-    checks: ['3,000+ users since 2024', '1,500–2,000 pages a day', '$1,500+ revenue through Cashfree'],
+    checks: ['28,000+ users since 2025', '6,000 pages a day', 'Distributed system behind every print'],
     concept:
-      'A self-service printing kiosk connected to the cloud. Students upload, pay and print, and it has been in continuous production use since 2024.',
+      'A self-service cloud printing system. People send a document from their phone and pick up the print; a distributed backend queues, routes and tracks every job. In continuous production use since 2025.',
     process: [
-      'Architected the cloud backend with a real-time print queue and direct printer integration.',
-      'Processes 1,500–2,000 pages a day for 3,000+ users.',
-      'Integrated Cashfree for end-to-end payments, earning $40–$60 a day.',
-      'Built monitoring for uptime and revenue.',
+      'Designed it as a distributed system: a cloud job queue with real-time routing to the printers.',
+      'Serves 28,000+ users and about 6,000 pages a day.',
+      'Built direct printer integration and live job tracking.',
+      'Built monitoring for uptime and throughput.',
     ],
-    tools: ['Python', 'Node.js', 'PostgreSQL', 'Azure', 'Cashfree'],
+    tools: ['Python', 'Node.js', 'PostgreSQL', 'Azure'],
   },
   {
     id: 'multilingual-crm',
@@ -83,40 +91,20 @@ export const projects: Project[] = [
     tools: ['Python', 'FastAPI', 'LangChain', 'FAISS', 'Sarvam AI', 'Meritto CRM'],
   },
   {
-    id: 'nhai-road',
-    title: 'NHAI Road Analysis',
-    subtitle: 'Road defects from satellite imagery',
-    year: '2025',
-    monogram: 'N',
-    checks: ['Potholes, roundabouts and road types', 'SAM + Swin Transformer segmentation', 'ISRO and NHAI satellite data'],
+    id: 'demandsense',
+    title: 'DemandSense',
+    subtitle: 'SKU-level demand forecasting',
+    year: '2026',
+    monogram: 'D',
+    checks: ['LightGBM + Prophet hybrid', '17% lower error than a moving-average baseline', 'Reorder alerts over FastAPI'],
     concept:
-      'Automated pothole detection, roundabout detection and road-type classification from satellite imagery, using a dataset supplied by ISRO and NHAI.',
+      'An AI supply-chain platform that predicts demand per product and warehouse from sales history, seasonality and outside signals such as holidays, promotions and weather.',
     process: [
-      'Reused the SAM + Swin Transformer approach proven in the landslide research.',
-      'Processed the ISRO and NHAI imagery end to end.',
-      'Combined segmentation output with OpenStreetMap context.',
-      'Designed a modular inference pipeline for real-world deployment.',
+      'Engineered a hybrid LightGBM + Prophet pipeline that cut MAPE by 17% against moving-average baselines.',
+      'Built lag features, rolling averages and holiday flags from a Kaggle demand dataset.',
+      'Served forecasts, accuracy and reorder-point alerts from a FastAPI backend.',
+      'Designed a Next.js dashboard for demand trends, forecast-vs-actual and inventory health.',
     ],
-    tools: ['PyTorch', 'OpenCV', 'SAM', 'Swin Transformer', 'OpenStreetMap'],
-  },
-  {
-    id: 'composio-audit',
-    title: '100-App Integration Audit',
-    subtitle: 'MCP-backed research pipeline',
-    monogram: 'C',
-    checks: ['Composio MCP as ground truth', 'Web search + LLM fallback', 'Human-verified accuracy scoring'],
-    concept:
-      'An automated pipeline that audited 100 third-party apps for integration readiness, then turned the results into a product-level map of easy wins and apps that need outreach.',
-    process: [
-      'Checked each app against the Composio MCP catalog first, then fell back to web search and LLM extraction from live API docs.',
-      'Built a human-in-the-loop verification step with seeded sampling and strict and lenient scoring.',
-      'Clustered apps by auth model and access type to flag self-serve “easy wins”.',
-      'Made it crash-safe with atomic writes and per-app progress, and shipped a live dashboard.',
-    ],
-    tools: ['Python', 'Composio MCP', 'GPT-4.1-mini', 'Vercel'],
-    links: [
-      { label: 'Live dashboard', href: 'https://composio-assignment-psi.vercel.app' },
-      { label: 'Repository', href: 'https://github.com/kazuma761/composio_assignment' },
-    ],
+    tools: ['Python', 'FastAPI', 'Next.js', 'LightGBM', 'Prophet', 'PostgreSQL'],
   },
 ];

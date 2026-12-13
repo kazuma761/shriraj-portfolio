@@ -17,11 +17,18 @@ export function PillNav() {
   );
 }
 
-/** Glass pill that appears once the hero has scrolled away. */
+/** Glass pill that appears once the hero has scrolled away; it hides while you scroll down so it never sits on content. */
 export function FloatingNav() {
   const [show, setShow] = useState(false);
   useEffect(() => {
-    const onScroll = () => setShow(window.scrollY > window.innerHeight * 0.85);
+    let lastY = window.scrollY;
+    const onScroll = () => {
+      const y = window.scrollY;
+      if (y < window.innerHeight * 0.85) setShow(false);
+      else if (y < lastY - 4) setShow(true);
+      else if (y > lastY + 4) setShow(false);
+      if (Math.abs(y - lastY) > 4) lastY = y;
+    };
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);

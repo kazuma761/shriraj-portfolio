@@ -32,14 +32,18 @@ export function Projects() {
           </Reveal>
 
           {projects.map((p, i) => (
-            <Reveal key={p.id} delay={((i + 1) % 4) * 0.08}>
-              <button type="button" className="wcard" onClick={() => setOpen(p)} aria-haspopup="dialog">
-                <span className="mono" aria-hidden="true">{p.monogram}</span>
+            <Reveal key={p.id} delay={((i + 1) % 4) * 0.08} className={p.wide ? 'span-2' : undefined}>
+              <button type="button" className={p.wide ? 'wcard wide' : 'wcard'} onClick={() => setOpen(p)} aria-haspopup="dialog">
+                <span className="w-top">
+                  <span className="mono" aria-hidden="true">{p.monogram}</span>
+                  {p.badge && <span className="w-badge">{p.badge}</span>}
+                </span>
                 <h3 className="w-title">
                   {p.title}
                   <sup>{String(i + 1).padStart(2, '0')}</sup>
                 </h3>
                 <p className="w-sub">{p.subtitle}</p>
+                {p.wide && <p className="w-desc">{p.concept}</p>}
                 <ul className="checks">
                   {p.checks.map((c) => (
                     <li key={c}>{c}</li>
