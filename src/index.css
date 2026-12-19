@@ -398,13 +398,27 @@
   .hero-label { white-space: normal; }
   .work-grid > .span-2 { grid-column: auto; }
   .wcard.wide .checks { grid-template-columns: 1fr; }
-  .uc { height: auto; min-height: 430px; }
-  .uc-steps { --sw: 172px; top: 56px; transform: translateX(-50%); }
-  .uc-line { width: 22px; }
-  .uc-data { min-height: 520px; }
+  /* Phones: the three system cards become a static, stacked layout (no dragging, cursor or pulses). */
+  .uc { height: auto; min-height: 0; display: flex; flex-direction: column; touch-action: auto; user-select: auto; -webkit-user-select: auto; }
+  .uc-grass { transform: none; transition: none; }
+  .uc-box, .uc-arc.a2 { display: none; }
+  .uc-text, .uc-text.left { position: relative; inset: auto; max-width: none; padding: 20px 20px 26px; text-align: left; }
+  .uc-text p:last-child { margin-left: 0; max-width: none; }
+
+  .uc-toy { position: relative; inset: auto; height: 220px; flex: none; }
+  .uc-disc { pointer-events: none; cursor: default; }
+
+  .uc-steps { position: relative; inset: auto; transform: none; flex-direction: column; align-items: stretch; padding: 24px 20px 0; }
+  .uc-step { width: auto; }
+  .uc-step.on { transform: none; }
+  .uc-line { width: 1px; height: 14px; margin-left: 24px; }
+  .uc-pulse, .uc-cursor { display: none; }
+
   .uc-data .uc-grass { -webkit-mask-image: linear-gradient(to bottom, transparent 10%, #000 70%); mask-image: linear-gradient(to bottom, transparent 10%, #000 70%); }
-  .uc-chart { left: 20px; right: 20px; top: 22px; bottom: auto; width: auto; height: 230px; }
-  .uc-text.left { max-width: none; right: 20px; left: 20px; }
+  .uc-chart { position: relative; inset: auto; width: auto; height: 250px; margin: 22px 20px 0; flex: none; cursor: default; touch-action: auto; }
+  .uc-chart-h { flex-wrap: wrap; gap: 4px 16px; }
+  .uc-read, .uc-read.flip { transform: translate(-50%, calc(-100% - 18px)); }
+  .uc-dot, .uc-drop, .uc-read { transition: none; }
 
   .hero-bottom { grid-template-columns: 1fr; }
   .hero-name, .hero-side { grid-column: 1 / -1; }

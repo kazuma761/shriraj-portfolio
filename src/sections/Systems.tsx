@@ -389,6 +389,7 @@ function IngestChart() {
     <div
       className="uc-chart"
       onPointerMove={(e) => {
+        if (e.pointerType !== 'mouse') return;
         const r = e.currentTarget.getBoundingClientRect();
         setHour(Math.max(1, Math.min(23, ((e.clientX - r.left) / r.width) * 24)));
       }}
