@@ -430,6 +430,10 @@
   .work-grid { grid-auto-rows: auto; }
   .wcard { min-height: 360px; }
   .foot-grid { grid-template-columns: 1fr 1fr; }
+  /* Footer on phones: the clip only sits behind the call-to-action (less zoom), the links get a clean dark tint. */
+  .foot { min-height: 0; background: #0a1f2b; }
+  .foot > video { bottom: auto; height: 56%; -webkit-mask-image: linear-gradient(#000 78%, transparent); mask-image: linear-gradient(#000 78%, transparent); }
+  .foot-glass { background: linear-gradient(180deg, rgba(8,30,44,.25) 0%, rgba(8,28,40,.86) 38%, #0a1f2b 100%); }
   .stats { grid-template-columns: 1fr 1fr; }
   .stat { min-height: 180px; }
 }
