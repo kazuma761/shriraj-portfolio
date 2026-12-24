@@ -40,8 +40,8 @@ export function ContactFooter() {
           <div className="foot-col">
             <h3>Elsewhere</h3>
             <ul>
-              <li><a href={site.github} target="_blank" rel="noreferrer">GitHub</a></li>
-              <li><a href={site.linkedin} target="_blank" rel="noreferrer">LinkedIn</a></li>
+              <li><a href={site.github} target="_blank" rel="me noreferrer">GitHub</a></li>
+              <li><a href={site.linkedin} target="_blank" rel="me noreferrer">LinkedIn</a></li>
               <li><a href={`mailto:${site.email}`}>Email</a></li>
             </ul>
           </div>
@@ -56,8 +56,8 @@ export function ContactFooter() {
         <div className="foot-row">
           <p>© {site.year} {site.name}</p>
           <div className="socials">
-            <a href={site.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn"><LinkedinIcon /></a>
-            <a href={site.github} target="_blank" rel="noreferrer" aria-label="GitHub"><GithubIcon /></a>
+            <a href={site.linkedin} target="_blank" rel="me noreferrer" aria-label="LinkedIn"><LinkedinIcon /></a>
+            <a href={site.github} target="_blank" rel="me noreferrer" aria-label="GitHub"><GithubIcon /></a>
             <a href={`mailto:${site.email}`} aria-label="Email"><MailIcon /></a>
           </div>
         </div>
@@ -70,9 +70,10 @@ export function MiniFooter() {
   return (
     <footer className="mini-foot">
       <span>© {site.year} {site.name}</span>
-      <span className="flex gap-6">
+      <span className="flex flex-wrap gap-x-6 gap-y-2">
         <a href={`mailto:${site.email}`}>Email</a>
-        <a href={site.github} target="_blank" rel="noreferrer">GitHub</a>
+        <a href={site.linkedin} target="_blank" rel="me noreferrer">LinkedIn</a>
+        <a href={site.github} target="_blank" rel="me noreferrer">GitHub</a>
         <Link to="/">Home</Link>
       </span>
     </footer>
