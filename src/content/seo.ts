@@ -8,7 +8,7 @@ export const pages = {
     path: '/',
     title: `${site.name} · ${site.role}`,
     description:
-      'Shriraj Pardeshi, full stack AI/ML engineer in Bangalore. Production AI systems that save about $1M a year, nine published papers and one granted patent.',
+      'Shriraj Pardeshi, full stack AI/ML engineer in Bangalore. AI systems that save about $1M a year, nine published papers, one patent and six hackathon wins.',
   },
   research: {
     path: '/research',

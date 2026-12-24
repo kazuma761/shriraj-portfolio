@@ -51,5 +51,5 @@ export const about = {
     { text: 'who takes models from paper to production.' },
   ],
   body:
-    'Computer Science at Alliance University, Bangalore. Nine published papers on computer vision, medical imaging and IoT, and one granted patent. I build the whole system around the model, from inference and APIs to data pipelines and the front end, and keep it running for real users. The systems I have in production save about $1M a year.',
+    'Computer Science at Alliance University, Bangalore. Nine published papers on computer vision, medical imaging and IoT, one granted patent and six hackathon wins. I build the whole system around the model, from inference and APIs to data pipelines and the front end, and keep it running for real users. The systems I have in production save about $1M a year.',
 };

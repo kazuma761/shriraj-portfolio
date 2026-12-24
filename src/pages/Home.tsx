@@ -5,6 +5,7 @@ import { homeData } from '@/content/structuredData';
 import { About } from '@/sections/About';
 import { Achievements, Stack } from '@/sections/Achievements';
 import { Experience } from '@/sections/Experience';
+import { Hackathons } from '@/sections/Hackathons';
 import { Hero } from '@/sections/Hero';
 import { Projects } from '@/sections/Projects';
 import { ResearchTeaser } from '@/sections/ResearchTeaser';
@@ -25,6 +26,7 @@ export default function Home() {
         <Achievements />
         <Stack />
         <ResearchTeaser />
+        <Hackathons />
       </main>
       <ContactFooter />
     </>
