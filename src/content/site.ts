@@ -43,7 +43,7 @@ export const navLinks = [
 
 export const about = {
   heading: [
-    { text: "I'm Shriraj," },
+    { text: "I'm Shriraj Pardeshi," },
     { text: 'a full stack AI/ML engineer', className: 'it' },
     { text: 'who takes models from paper to production.' },
   ],
