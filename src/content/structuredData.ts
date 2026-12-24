@@ -1,3 +1,4 @@
+import { hackathons, hackathonsIntro } from './hackathons';
 import { papers } from './research';
 import { about, site } from './site';
 
@@ -20,7 +21,11 @@ const person = {
   address: { '@type': 'PostalAddress', addressLocality: 'Bengaluru', addressRegion: 'Karnataka', addressCountry: 'IN' },
   alumniOf: { '@type': 'CollegeOrUniversity', name: 'Alliance University' },
   knowsAbout: ['Machine learning', 'Computer vision', 'Multi-agent systems', 'Text-to-SQL', 'Data platforms', 'Medical imaging'],
-  award: ['REVA University Gamethon, first place', 'Selected for AI Summit India 2026', 'Top 10, Johns Hopkins Health-Hack 2025'],
+  award: [
+    `Winner of ${hackathonsIntro.won} hackathons`,
+    ...hackathons.map((h) => `${h.title} ${h.year}: ${h.won ? 'winner' : `${h.result.value} ${h.result.label}`}`),
+    'Selected for AI Summit India 2026',
+  ],
 };
 
 export const homeData = {
