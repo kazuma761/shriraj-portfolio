@@ -8,10 +8,10 @@ export const currentRole = {
 };
 
 export const stats = [
+  { label: 'Impact', value: '~$1M', caption: 'saved every year', accent: true },
   { label: 'Reach', value: '100K+', caption: 'users served', video: true },
   { label: 'Load', value: '1M+', caption: 'API calls a day' },
   { label: 'Speed', value: '<1s', caption: 'end to end, with several APIs per request' },
-  { label: 'Impact', value: '~$1M', caption: 'saved per year', accent: true },
 ];
 
 /** The three systems, shown as the interactive cards in src/sections/Systems.tsx. */

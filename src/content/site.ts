@@ -6,7 +6,7 @@ export const site = {
   role: 'Full Stack AI/ML Engineer',
   location: 'Bangalore',
   heroLine:
-    'I build AI systems end to end, from the model to the product people use, and publish the research behind them.',
+    'I build AI systems end to end, from the model to the product people use. The ones in production save about $1M a year.',
   footerTagline: 'Full stack AI/ML engineer in Bangalore. Production ML, data platforms and research.',
   email: 'shriraj.pc1@gmail.com',
   github: 'https://github.com/kazuma761',
@@ -48,5 +48,5 @@ export const about = {
     { text: 'who takes models from paper to production.' },
   ],
   body:
-    'Computer Science at Alliance University, Bangalore. Nine published papers on computer vision, medical imaging and IoT, and one granted patent. I build the whole system around the model, from inference and APIs to data pipelines and the front end, and keep it running for real users.',
+    'Computer Science at Alliance University, Bangalore. Nine published papers on computer vision, medical imaging and IoT, and one granted patent. I build the whole system around the model, from inference and APIs to data pipelines and the front end, and keep it running for real users. The systems I have in production save about $1M a year.',
 };
