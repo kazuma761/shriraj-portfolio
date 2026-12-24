@@ -307,7 +307,7 @@ function AgentFlow() {
       <div ref={wrap} className="uc-steps" aria-hidden="true">
         {steps.map((s, i) => {
           const Icon = stepIcons[i];
-          const pulsing = active !== null ? i <= active : !reduce && idleLine === i;
+          const pulsing = active !== null ? i <= active : !reduce && tick > 0 && idleLine === i;
           return (
             <Fragment key={s.title}>
               {i > 0 && (

@@ -1,9 +1,10 @@
 import { Link } from 'react-router-dom';
 import { TopBar } from '@/components/Nav';
+import { notFoundTitle } from '@/content/seo';
 import { usePageTitle } from './usePageTitle';
 
 export default function NotFound() {
-  usePageTitle('Not found');
+  usePageTitle(notFoundTitle);
   return (
     <div className="wrap">
       <TopBar />

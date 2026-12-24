@@ -6,10 +6,11 @@ import { Experience } from '@/sections/Experience';
 import { Hero } from '@/sections/Hero';
 import { Projects } from '@/sections/Projects';
 import { ResearchTeaser } from '@/sections/ResearchTeaser';
+import { pages } from '@/content/seo';
 import { usePageTitle } from './usePageTitle';
 
 export default function Home() {
-  usePageTitle();
+  usePageTitle(pages.home.title);
   return (
     <>
       <FloatingNav />

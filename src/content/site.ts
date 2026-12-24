@@ -13,6 +13,8 @@ export const site = {
   linkedin: 'https://www.linkedin.com/in/shriraj-pardeshi-2a4407248/',
   resume: '/resume.pdf',
   year: 2026,
+  /** The one address search engines should index (shriraj.blog without www is not it). */
+  url: 'https://www.shriraj.blog',
 };
 
 // Background clips (hosted on the design prompts' CDN; self-host later if they ever go away).

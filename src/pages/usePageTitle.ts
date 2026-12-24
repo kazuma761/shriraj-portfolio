@@ -1,8 +1,8 @@
 import { useEffect } from 'react';
-import { site } from '@/content/site';
 
-export function usePageTitle(page?: string) {
+/** Keeps the tab title right when moving between pages without a reload. */
+export function usePageTitle(title: string) {
   useEffect(() => {
-    document.title = page ? `${page} · ${site.name}` : `${site.name} · ${site.role}`;
-  }, [page]);
+    document.title = title;
+  }, [title]);
 }
