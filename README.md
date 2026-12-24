@@ -24,9 +24,10 @@ All copy lives in `src/content/`, so changing text never means touching layout:
 | `achievements.ts` | achievement tiles and the tech-stack rows |
 | `research.ts` | papers, the featured compendium entry, the landslide deep dive |
 | `proof.ts` | photos, event certificates, course certificates |
+| `seo.ts` | title and search description of each page |
 
 Files linked from the site (papers, certificates, résumé, photos) are in `public/`.
 
 ## Deploy
 
-Vercel, framework preset "Vite". `vercel.json` rewrites routes to `index.html` so `/research` and `/proof` work on refresh.
+Vercel, framework preset "Vite". `npm run build` also runs `scripts/prerender.mjs`, which writes a finished HTML file for each page in `src/content/seo.ts`, plus `404.html` and `sitemap.xml`.

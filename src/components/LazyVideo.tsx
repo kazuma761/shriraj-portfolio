@@ -27,6 +27,11 @@ export function LazyVideo({
     const video = ref.current;
     if (!video) return;
     const still = prefersReducedMotion();
+    if (still) {
+      // The prerendered HTML can't know this preference, so it always arrives with autoplay on.
+      video.autoplay = false;
+      video.pause();
+    }
     const io = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {

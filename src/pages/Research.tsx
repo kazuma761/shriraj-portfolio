@@ -3,10 +3,11 @@ import { MiniFooter } from '@/components/Footer';
 import { TopBar } from '@/components/Nav';
 import { ArrowNE, Label } from '@/components/ui';
 import { Reveal, WordsPullUp } from '@/components/motion';
+import { pages } from '@/content/seo';
 import { usePageTitle } from './usePageTitle';
 
 export default function Research() {
-  usePageTitle('Research');
+  usePageTitle(pages.research.title);
   return (
     <div className="wrap">
       <TopBar />

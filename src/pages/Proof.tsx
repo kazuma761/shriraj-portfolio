@@ -4,6 +4,7 @@ import { MiniFooter } from '@/components/Footer';
 import { TopBar } from '@/components/Nav';
 import { ArrowNE, Label } from '@/components/ui';
 import { Reveal, WordsPullUp } from '@/components/motion';
+import { pages } from '@/content/seo';
 import { usePageTitle } from './usePageTitle';
 
 function CredentialGrid({ items }: { items: Credential[] }) {
@@ -26,7 +27,7 @@ function CredentialGrid({ items }: { items: Credential[] }) {
 }
 
 export default function Proof() {
-  usePageTitle('Proof');
+  usePageTitle(pages.proof.title);
   return (
     <div className="wrap">
       <TopBar />
