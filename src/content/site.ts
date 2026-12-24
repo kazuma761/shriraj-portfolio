@@ -9,6 +9,7 @@ export const site = {
     'I build AI systems end to end, from the model to the product people use, and publish the research behind them.',
   footerTagline: 'Full stack AI/ML engineer in Bangalore. Production ML, data platforms and research.',
   email: 'shriraj.pc1@gmail.com',
+  ieee: 'https://ieeexplore.ieee.org/author/733009146478602',
   github: 'https://github.com/kazuma761',
   linkedin: 'https://www.linkedin.com/in/shriraj-pardeshi-2a4407248/',
   resume: '/resume.pdf',
