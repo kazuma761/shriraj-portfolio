@@ -10,7 +10,7 @@ export const site = {
   footerTagline: 'Full stack AI/ML engineer in Bangalore. Production ML, data platforms and research.',
   email: 'shriraj.pc1@gmail.com',
   github: 'https://github.com/kazuma761',
-  linkedin: 'https://www.linkedin.com/in/shriraj-pardeshi-45900041a/',
+  linkedin: 'https://www.linkedin.com/in/shriraj-pardeshi-2a4407248/',
   resume: '/resume.pdf',
   year: 2026,
 };
