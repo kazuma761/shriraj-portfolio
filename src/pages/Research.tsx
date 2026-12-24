@@ -1,6 +1,9 @@
 import { deepDive, featured, papers, researchIntro } from '@/content/research';
 import { MiniFooter } from '@/components/Footer';
 import { TopBar } from '@/components/Nav';
+import { StructuredData } from '@/components/StructuredData';
+import { site } from '@/content/site';
+import { researchData } from '@/content/structuredData';
 import { ArrowNE, Label } from '@/components/ui';
 import { Reveal, WordsPullUp } from '@/components/motion';
 import { usePageTitle } from './usePageTitle';
@@ -9,6 +12,7 @@ export default function Research() {
   usePageTitle('Research');
   return (
     <div className="wrap">
+      <StructuredData data={researchData} />
       <TopBar />
       <main>
         <section className="page-title">
@@ -67,6 +71,9 @@ export default function Research() {
               </Reveal>
             ))}
           </div>
+          <a className="btn-ghost glass mt-8" href={site.ieee} target="_blank" rel="me noreferrer">
+            Author profile on IEEE Xplore <ArrowNE />
+          </a>
         </section>
 
         <section className="sec">

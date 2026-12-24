@@ -9,10 +9,13 @@ export const site = {
     'I build AI systems end to end, from the model to the product people use, and publish the research behind them.',
   footerTagline: 'Full stack AI/ML engineer in Bangalore. Production ML, data platforms and research.',
   email: 'shriraj.pc1@gmail.com',
+  ieee: 'https://ieeexplore.ieee.org/author/733009146478602',
   github: 'https://github.com/kazuma761',
   linkedin: 'https://www.linkedin.com/in/shriraj-pardeshi-45900041a/',
   resume: '/resume.pdf',
   year: 2026,
+  /** The one address search engines should index (shriraj.blog without www is not it). */
+  url: 'https://www.shriraj.blog',
 };
 
 // Background clips (hosted on the design prompts' CDN; self-host later if they ever go away).
