@@ -1,5 +1,6 @@
 import { hackathons, hackathonsIntro } from '@/content/hackathons';
-import { Label } from '@/components/ui';
+import { site } from '@/content/site';
+import { ArrowNE, Label } from '@/components/ui';
 import { Reveal, WordsPullUp } from '@/components/motion';
 
 export function Hackathons() {
@@ -32,6 +33,11 @@ export function Hackathons() {
             </Reveal>
           ))}
         </div>
+        <Reveal>
+          <a className="btn-ghost glass mt-8" href={site.linkedin} target="_blank" rel="me noreferrer">
+            More wins on LinkedIn <ArrowNE />
+          </a>
+        </Reveal>
       </div>
     </section>
   );
