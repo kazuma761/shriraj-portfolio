@@ -5,7 +5,7 @@ import { about, site } from './site';
 // schema.org facts for search engines: who this site is about, and which profiles belong to the same person.
 
 const personId = `${site.url}/#person`;
-const myProfiles = [site.linkedin, site.github, site.ieee];
+const myProfiles = [site.linkedin, site.github, site.x, site.ieee];
 
 const person = {
   '@type': 'Person',
