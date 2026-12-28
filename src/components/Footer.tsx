@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom';
 import { media, site } from '@/content/site';
 import { LazyVideo } from './LazyVideo';
 import { Reveal } from './motion';
-import { GithubIcon, LinkedinIcon, MailIcon } from './ui';
+import { GithubIcon, LinkedinIcon, MailIcon, XIcon } from './ui';
 
 /** Contact call-to-action over the painted mountain, with the glass footer (Nexeus). */
 export function ContactFooter() {
@@ -42,6 +42,8 @@ export function ContactFooter() {
             <ul>
               <li><a href={site.github} target="_blank" rel="me noreferrer">GitHub</a></li>
               <li><a href={site.linkedin} target="_blank" rel="me noreferrer">LinkedIn</a></li>
+              <li><a href={site.x} target="_blank" rel="me noreferrer">X (Twitter)</a></li>
+              <li><a href={site.ieee} target="_blank" rel="me noreferrer">IEEE Xplore</a></li>
               <li><a href={`mailto:${site.email}`}>Email</a></li>
             </ul>
           </div>
@@ -58,6 +60,7 @@ export function ContactFooter() {
           <div className="socials">
             <a href={site.linkedin} target="_blank" rel="me noreferrer" aria-label="LinkedIn"><LinkedinIcon /></a>
             <a href={site.github} target="_blank" rel="me noreferrer" aria-label="GitHub"><GithubIcon /></a>
+            <a href={site.x} target="_blank" rel="me noreferrer" aria-label="X (Twitter)"><XIcon /></a>
             <a href={`mailto:${site.email}`} aria-label="Email"><MailIcon /></a>
           </div>
         </div>
@@ -74,6 +77,8 @@ export function MiniFooter() {
         <a href={`mailto:${site.email}`}>Email</a>
         <a href={site.linkedin} target="_blank" rel="me noreferrer">LinkedIn</a>
         <a href={site.github} target="_blank" rel="me noreferrer">GitHub</a>
+        <a href={site.x} target="_blank" rel="me noreferrer" aria-label="X (Twitter)">X</a>
+        <a href={site.ieee} target="_blank" rel="me noreferrer">IEEE</a>
         <Link to="/">Home</Link>
       </span>
     </footer>

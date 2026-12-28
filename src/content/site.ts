@@ -12,6 +12,7 @@ export const site = {
   ieee: 'https://ieeexplore.ieee.org/author/733009146478602',
   github: 'https://github.com/kazuma761',
   linkedin: 'https://www.linkedin.com/in/shriraj-pardeshi-2a4407248/',
+  x: 'https://x.com/ShrirajKun',
   resume: '/resume.pdf',
   year: 2026,
   /** The one address search engines should index (shriraj.blog without www is not it). */

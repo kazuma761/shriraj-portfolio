@@ -41,6 +41,7 @@ for (const { path, title, description } of Object.values(pages)) {
     `<meta property="og:image:height" content="630" />`,
     `<meta property="og:image:alt" content="Shriraj Pardeshi, Full Stack AI/ML Engineer" />`,
     `<meta name="twitter:card" content="summary_large_image" />`,
+    `<meta name="twitter:creator" content="@${site.x.split('/').pop()}" />`,
   ].join('\n    '));
 }
 
