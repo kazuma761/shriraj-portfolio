@@ -7,6 +7,8 @@ import { about, site } from './site';
 const personId = `${site.url}/#person`;
 const myProfiles = [site.linkedin, site.github, site.x, site.ieee];
 
+const university = { '@type': 'CollegeOrUniversity', name: 'Alliance University' };
+
 const person = {
   '@type': 'Person',
   '@id': personId,
@@ -19,7 +21,14 @@ const person = {
   url: `${site.url}/`,
   sameAs: myProfiles,
   address: { '@type': 'PostalAddress', addressLocality: 'Bengaluru', addressRegion: 'Karnataka', addressCountry: 'IN' },
-  alumniOf: { '@type': 'CollegeOrUniversity', name: 'Alliance University' },
+  alumniOf: university,
+  hasCredential: {
+    '@type': 'EducationalOccupationalCredential',
+    name: 'B.Tech in Computer Science',
+    credentialCategory: 'degree',
+    dateCreated: '2026',
+    recognizedBy: university,
+  },
   knowsAbout: ['Machine learning', 'Computer vision', 'Multi-agent systems', 'Text-to-SQL', 'Data platforms', 'Medical imaging'],
   award: [
     `Winner of ${hackathonsIntro.won} hackathons`,
